@@ -59,7 +59,11 @@ This project uses machine learning to predict whether a mushroom is **edible or 
 ├── make_figures.py                # draws the figures from saved results
 └── results/
     ├── results.json               # all numbers reported in the paper
-    └── fig1_pipeline.png ... fig7_learning_curves.png
+    ├── fig1_pipeline.png ... fig7_learning_curves.png
+    ├── lr_coef_with_odor.csv      # logistic regression coefficients (Figure 5)
+    ├── lr_coef_without_odor.csv
+    ├── pca.csv                    # 2-D PCA coordinates (Figure 4)
+    └── mushroom_decoded.csv       # dataset with readable category names
 ```
 
 ## How to run
