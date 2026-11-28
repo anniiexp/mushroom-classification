@@ -1,0 +1,834 @@
+{
+ "n": 8124,
+ "n_edible": 4208,
+ "n_poison": 3916,
+ "n_missing_stalk_root": 2480,
+ "levels": {
+  "cap-shape": 6,
+  "cap-surface": 4,
+  "cap-color": 10,
+  "bruises": 2,
+  "odor": 9,
+  "gill-attachment": 2,
+  "gill-spacing": 2,
+  "gill-size": 2,
+  "gill-color": 12,
+  "stalk-shape": 2,
+  "stalk-root": 5,
+  "stalk-surface-above-ring": 4,
+  "stalk-surface-below-ring": 4,
+  "stalk-color-above-ring": 9,
+  "stalk-color-below-ring": 9,
+  "veil-type": 1,
+  "veil-color": 4,
+  "ring-number": 3,
+  "ring-type": 5,
+  "spore-print-color": 9,
+  "population": 6,
+  "habitat": 7
+ },
+ "odor_crosstab": {
+  "almond": {
+   "edible": 400,
+   "poisonous": 0
+  },
+  "anise": {
+   "edible": 400,
+   "poisonous": 0
+  },
+  "creosote": {
+   "edible": 0,
+   "poisonous": 192
+  },
+  "fishy": {
+   "edible": 0,
+   "poisonous": 576
+  },
+  "foul": {
+   "edible": 0,
+   "poisonous": 2160
+  },
+  "musty": {
+   "edible": 0,
+   "poisonous": 36
+  },
+  "none": {
+   "edible": 3408,
+   "poisonous": 120
+  },
+  "pungent": {
+   "edible": 0,
+   "poisonous": 256
+  },
+  "spicy": {
+   "edible": 0,
+   "poisonous": 576
+  }
+ },
+ "spore_crosstab": {
+  "black": {
+   "edible": 1648,
+   "poisonous": 224
+  },
+  "brown": {
+   "edible": 1744,
+   "poisonous": 224
+  },
+  "buff": {
+   "edible": 48,
+   "poisonous": 0
+  },
+  "chocolate": {
+   "edible": 48,
+   "poisonous": 1584
+  },
+  "green": {
+   "edible": 0,
+   "poisonous": 72
+  },
+  "orange": {
+   "edible": 48,
+   "poisonous": 0
+  },
+  "purple": {
+   "edible": 48,
+   "poisonous": 0
+  },
+  "white": {
+   "edible": 576,
+   "poisonous": 1812
+  },
+  "yellow": {
+   "edible": 48,
+   "poisonous": 0
+  }
+ },
+ "n_features_used": 21,
+ "one_rule_acc": {
+  "odor": 0.9852289512555391,
+  "spore-print-color": 0.8680452978828164,
+  "gill-color": 0.8050221565731167,
+  "ring-type": 0.7754800590841949,
+  "stalk-surface-above-ring": 0.7744953225012309,
+  "stalk-surface-below-ring": 0.7661250615460364,
+  "gill-size": 0.7562776957163959,
+  "bruises": 0.7439684884293452,
+  "population": 0.7218119153126539,
+  "stalk-color-above-ring": 0.7163958641063516,
+  "stalk-color-below-ring": 0.7144263909404235,
+  "habitat": 0.690300344657804,
+  "stalk-root": 0.6459871984244214,
+  "gill-spacing": 0.6159527326440177,
+  "cap-color": 0.5952732644017725,
+  "cap-surface": 0.5805022156573116,
+  "cap-shape": 0.5642540620384048,
+  "stalk-shape": 0.5529295913343181,
+  "ring-number": 0.5381585425898572,
+  "veil-color": 0.5189561792220581,
+  "gill-attachment": 0.517971442639094
+ },
+ "mutual_info_bits": {
+  "odor": 0.906074977384,
+  "spore-print-color": 0.4807049176849153,
+  "gill-color": 0.4169775234161314,
+  "ring-type": 0.31802151079353763,
+  "stalk-surface-above-ring": 0.2847255992184845,
+  "stalk-surface-below-ring": 0.2718944733927465,
+  "stalk-color-above-ring": 0.2538451734622399,
+  "stalk-color-below-ring": 0.24141556652756663,
+  "gill-size": 0.23015437514804601,
+  "population": 0.20195801906685232,
+  "bruises": 0.19237948576121988,
+  "habitat": 0.15683360460509227,
+  "stalk-root": 0.13481763762727572,
+  "gill-spacing": 0.10088318399657037,
+  "cap-shape": 0.0487967019353731,
+  "ring-number": 0.03845266924309033,
+  "cap-color": 0.0360492829762039,
+  "cap-surface": 0.028590232773772664,
+  "veil-color": 0.023817016120916842,
+  "gill-attachment": 0.014165027250616299,
+  "stalk-shape": 0.007516772569664321
+ },
+ "class_entropy_bits": 0.9990678968724603,
+ "n_train": 5686,
+ "n_test": 2438,
+ "test_poison": 1175,
+ "test_edible": 1263,
+ "with_odor": {
+  "Baseline": {
+   "accuracy": 0.5180475799835931,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 1175,
+   "tp": 0,
+   "best_params": {},
+   "cv_f1": 0.5179388610919184,
+   "cv_f1_std": 0.00018208432451816137,
+   "cv_acc": 0.5179388610919184,
+   "cv_acc_std": 0.00018208432451816137,
+   "tune_time_s": 0.08091991699984646,
+   "fit_time_s": 0.009380292000059853
+  },
+  "Logistic Regression": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 10
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 1.5867707500001416,
+   "fit_time_s": 0.012596083000062208
+  },
+  "Linear SVM": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 1
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 0.6841747919997943,
+   "fit_time_s": 0.040768332999959966,
+   "n_support_vectors": 202
+  },
+  "RBF SVM": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 1,
+    "gamma": "scale"
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 4.330723417000172,
+   "fit_time_s": 0.14738041700002213,
+   "n_support_vectors": 730
+  }
+ },
+ "without_odor": {
+  "Baseline": {
+   "accuracy": 0.5180475799835931,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 1175,
+   "tp": 0,
+   "best_params": {},
+   "cv_f1": 0.5179388610919184,
+   "cv_f1_std": 0.00018208432451816137,
+   "cv_acc": 0.5179388610919184,
+   "cv_acc_std": 0.00018208432451816137,
+   "tune_time_s": 0.07528654199995799,
+   "fit_time_s": 0.009785124999780237
+  },
+  "Logistic Regression": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 10
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 0.19593129199984105,
+   "fit_time_s": 0.01455158399994616
+  },
+  "Linear SVM": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 1
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 0.7759943749997547,
+   "fit_time_s": 0.06114691699985997,
+   "n_support_vectors": 296
+  },
+  "RBF SVM": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 1,
+    "gamma": "scale"
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 4.157219750000422,
+   "fit_time_s": 0.13682837500027745,
+   "n_support_vectors": 670
+  }
+ },
+ "without_odor_spore": {
+  "Baseline": {
+   "accuracy": 0.5180475799835931,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 1175,
+   "tp": 0,
+   "best_params": {},
+   "cv_f1": 0.5179388610919184,
+   "cv_f1_std": 0.00018208432451816137,
+   "cv_acc": 0.5179388610919184,
+   "cv_acc_std": 0.00018208432451816137,
+   "tune_time_s": 0.06869750000032582,
+   "fit_time_s": 0.008935750000091502
+  },
+  "Logistic Regression": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 10
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 0.2149672499999724,
+   "fit_time_s": 0.017782667000119545
+  },
+  "Linear SVM": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 1
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 0.8323828749998938,
+   "fit_time_s": 0.06205204199977743,
+   "n_support_vectors": 355
+  },
+  "RBF SVM": {
+   "accuracy": 1.0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "tn": 1263,
+   "fp": 0,
+   "fn": 0,
+   "tp": 1175,
+   "best_params": {
+    "C": 1,
+    "gamma": "scale"
+   },
+   "cv_f1": 1.0,
+   "cv_f1_std": 0.0,
+   "cv_acc": 1.0,
+   "cv_acc_std": 0.0,
+   "tune_time_s": 3.5699009999998452,
+   "fit_time_s": 0.11500008299981346,
+   "n_support_vectors": 622
+  }
+ },
+ "lr_coef_with": {
+  "most_poison": {
+   "spore-print-color_green": 4.939,
+   "odor_foul": 4.785,
+   "stalk-root_bulbous": 4.122,
+   "odor_creosote": 3.776,
+   "gill-size_narrow": 3.684,
+   "stalk-surface-above-ring_silky": 3.6,
+   "odor_pungent": 3.044,
+   "gill-spacing_close": 2.941
+  },
+  "most_edible": {
+   "odor_none": -6.416,
+   "odor_anise": -3.728,
+   "odor_almond": -3.611,
+   "gill-size_broad": -3.413,
+   "gill-spacing_crowded": -2.671,
+   "ring-type_flaring": -2.38,
+   "stalk-surface-below-ring_fibrous": -2.358,
+   "spore-print-color_brown": -2.345
+  },
+  "n_onehot": 116
+ },
+ "lr_coef_without": {
+  "most_poison": {
+   "gill-color_buff": 9.732,
+   "stalk-root_bulbous": 8.029,
+   "spore-print-color_chocolate": 6.055,
+   "stalk-surface-above-ring_silky": 4.799,
+   "gill-size_narrow": 4.71,
+   "stalk-shape_enlarging": 3.769,
+   "spore-print-color_green": 3.693,
+   "ring-type_evanescent": 2.805
+  },
+  "most_edible": {
+   "ring-type_flaring": -8.659,
+   "gill-size_broad": -5.538,
+   "stalk-color-below-ring_brown": -5.148,
+   "stalk-shape_tapering": -4.597,
+   "spore-print-color_purple": -4.342,
+   "ring-number_two": -3.963,
+   "stalk-surface-above-ring_smooth": -3.552,
+   "stalk-root_rooted": -3.475
+  },
+  "n_onehot": 107
+ },
+ "perm_with_Logistic Regression": {
+  "odor": [
+   0.1434,
+   0.0067
+  ],
+  "gill-size": [
+   0.0571,
+   0.0035
+  ],
+  "gill-spacing": [
+   0.0168,
+   0.0012
+  ],
+  "stalk-surface-above-ring": [
+   0.0102,
+   0.0016
+  ],
+  "stalk-root": [
+   0.0093,
+   0.0022
+  ],
+  "spore-print-color": [
+   0.0059,
+   0.0007
+  ],
+  "stalk-shape": [
+   0.0011,
+   0.0005
+  ],
+  "population": [
+   0.001,
+   0.0004
+  ],
+  "cap-color": [
+   0.0003,
+   0.0002
+  ],
+  "gill-color": [
+   0.0002,
+   0.0002
+  ]
+ },
+ "perm_with_RBF SVM": {
+  "odor": [
+   0.0211,
+   0.0026
+  ],
+  "spore-print-color": [
+   0.0018,
+   0.0007
+  ],
+  "gill-size": [
+   0.0005,
+   0.0003
+  ],
+  "cap-shape": [
+   0.0,
+   0.0
+  ],
+  "stalk-surface-below-ring": [
+   0.0,
+   0.0
+  ],
+  "population": [
+   0.0,
+   0.0
+  ],
+  "ring-type": [
+   0.0,
+   0.0
+  ],
+  "ring-number": [
+   0.0,
+   0.0
+  ],
+  "veil-color": [
+   0.0,
+   0.0
+  ],
+  "stalk-color-below-ring": [
+   0.0,
+   0.0
+  ]
+ },
+ "perm_without_Logistic Regression": {
+  "gill-size": [
+   0.1955,
+   0.0074
+  ],
+  "gill-color": [
+   0.1586,
+   0.0075
+  ],
+  "stalk-root": [
+   0.1017,
+   0.0053
+  ],
+  "stalk-shape": [
+   0.0852,
+   0.0032
+  ],
+  "spore-print-color": [
+   0.0723,
+   0.0045
+  ],
+  "stalk-surface-above-ring": [
+   0.0723,
+   0.0039
+  ],
+  "gill-spacing": [
+   0.0228,
+   0.0017
+  ],
+  "ring-number": [
+   0.0156,
+   0.0014
+  ],
+  "stalk-color-below-ring": [
+   0.0125,
+   0.0014
+  ],
+  "ring-type": [
+   0.0067,
+   0.0006
+  ]
+ },
+ "perm_without_RBF SVM": {
+  "gill-size": [
+   0.0472,
+   0.0028
+  ],
+  "stalk-root": [
+   0.0155,
+   0.0019
+  ],
+  "stalk-shape": [
+   0.0077,
+   0.0008
+  ],
+  "bruises": [
+   0.003,
+   0.0007
+  ],
+  "spore-print-color": [
+   0.0027,
+   0.001
+  ],
+  "cap-surface": [
+   0.0005,
+   0.0003
+  ],
+  "cap-shape": [
+   0.0,
+   0.0
+  ],
+  "stalk-color-below-ring": [
+   0.0,
+   0.0
+  ],
+  "population": [
+   0.0,
+   0.0
+  ],
+  "ring-type": [
+   0.0,
+   0.0
+  ]
+ },
+ "l1_path": {
+  "0.01": {
+   "nonzero": 10,
+   "test_acc": 0.9782608695652174,
+   "recall": 0.9795744680851064,
+   "features": [
+    "bruises_bruises",
+    "bruises_no",
+    "odor_foul",
+    "odor_none",
+    "gill-size_broad",
+    "gill-size_narrow",
+    "stalk-surface-above-ring_silky",
+    "ring-type_pendant",
+    "spore-print-color_brown",
+    "population_several"
+   ]
+  },
+  "0.05": {
+   "nonzero": 16,
+   "test_acc": 0.9971287940935193,
+   "recall": 0.9940425531914894,
+   "features": null
+  },
+  "0.1": {
+   "nonzero": 14,
+   "test_acc": 0.9971287940935193,
+   "recall": 0.9940425531914894,
+   "features": null
+  },
+  "0.5": {
+   "nonzero": 19,
+   "test_acc": 0.9983593109105825,
+   "recall": 0.9965957446808511,
+   "features": null
+  },
+  "1": {
+   "nonzero": 20,
+   "test_acc": 0.9987694831829368,
+   "recall": 0.9974468085106383,
+   "features": null
+  }
+ },
+ "learning_curve": {
+  "Logistic Regression": {
+   "20": [
+    0.9110336341263331,
+    0.029284375705119582
+   ],
+   "50": [
+    0.9489950779327317,
+    0.018391218613772468
+   ],
+   "100": [
+    0.9675348646431502,
+    0.012502704186280186
+   ],
+   "200": [
+    0.9840032813781786,
+    0.005276735164179077
+   ],
+   "500": [
+    0.9948318293683347,
+    0.0028251313138183093
+   ],
+   "1000": [
+    0.9983182936833469,
+    0.0019014482340441686
+   ]
+  },
+  "Linear SVM": {
+   "20": [
+    0.9110541427399508,
+    0.03101870012139588
+   ],
+   "50": [
+    0.9516406890894176,
+    0.01840750612402215
+   ],
+   "100": [
+    0.9681911402789172,
+    0.01138069149126079
+   ],
+   "200": [
+    0.9863412633305988,
+    0.005905768574331688
+   ],
+   "500": [
+    0.9961648892534865,
+    0.00238914345917973
+   ],
+   "1000": [
+    0.9987899917965544,
+    0.001134295062266181
+   ]
+  },
+  "RBF SVM": {
+   "20": [
+    0.9036095159967186,
+    0.02050369095966132
+   ],
+   "50": [
+    0.9305988515176375,
+    0.019551325075108893
+   ],
+   "100": [
+    0.9595365053322397,
+    0.016105870116074186
+   ],
+   "200": [
+    0.9780557834290402,
+    0.01010847907989273
+   ],
+   "500": [
+    0.9938474159146841,
+    0.004050126673119679
+   ],
+   "1000": [
+    0.997887612797375,
+    0.0016523121927448257
+   ]
+  }
+ },
+ "learning_curve_no_odor": {
+  "Logistic Regression": {
+   "20": [
+    0.8814397046759639,
+    0.023948397340900006
+   ],
+   "50": [
+    0.925082034454471,
+    0.02008515867527589
+   ],
+   "100": [
+    0.9520713699753897,
+    0.013685424144412456
+   ],
+   "200": [
+    0.9709598031173095,
+    0.006229489276442259
+   ],
+   "500": [
+    0.9849876948318294,
+    0.005620108570961073
+   ],
+   "1000": [
+    0.9939499589827729,
+    0.0028384247249025225
+   ]
+  },
+  "Linear SVM": {
+   "20": [
+    0.8799835931091057,
+    0.02771666101205564
+   ],
+   "50": [
+    0.9263125512715341,
+    0.02143136385180346
+   ],
+   "100": [
+    0.9551886792452832,
+    0.012457273604394803
+   ],
+   "200": [
+    0.9721082854799015,
+    0.005294242100168195
+   ],
+   "500": [
+    0.9867514356029533,
+    0.006008848799273028
+   ],
+   "1000": [
+    0.99460623461854,
+    0.002321281545143844
+   ]
+  },
+  "RBF SVM": {
+   "20": [
+    0.8842698933552093,
+    0.01650976515394469
+   ],
+   "50": [
+    0.911115668580804,
+    0.01882511997320988
+   ],
+   "100": [
+    0.9384741591468415,
+    0.012988932543853879
+   ],
+   "200": [
+    0.9665709598031172,
+    0.011088694647935897
+   ],
+   "500": [
+    0.9877153404429858,
+    0.006127203598019534
+   ],
+   "1000": [
+    0.9973543888433142,
+    0.002237131615208694
+   ]
+  }
+ },
+ "mcnemar_with": {
+  "lr_right_svm_wrong": 0,
+  "lr_wrong_svm_right": 0
+ },
+ "mcnemar_without": {
+  "lr_right_svm_wrong": 0,
+  "lr_wrong_svm_right": 0
+ },
+ "mcnemar_without_odor_spore": {
+  "lr_right_svm_wrong": 0,
+  "lr_wrong_svm_right": 0
+ },
+ "pca_var": [
+  0.16810878874013188,
+  0.1388975527671462
+ ],
+ "versions": {
+  "python": "3.13.7",
+  "sklearn": "1.9.1",
+  "pandas": "3.1.1",
+  "numpy": "2.5.5"
+ }
+}
